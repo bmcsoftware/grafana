@@ -702,3 +702,5 @@ replace (
 // Use our fork of dolthub/go-mysql-server which makes non-cgo the default
 // since using a build tag is not sufficient for some use cases (e.g. developers tests in IDE).
 replace github.com/dolthub/go-mysql-server => github.com/grafana/go-mysql-server v0.20.2-grafana
+
+replace github.com/olekukonko/tablewriter => github.com/olekukonko/tablewriter v0.0.5
